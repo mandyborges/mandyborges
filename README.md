@@ -1,12 +1,8 @@
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
+  <img src="assets/banner.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
   <br/><br/>
-  <a href="https://www.linkedin.com/in/amandaborges-693262214">
-    <img src="https://img.shields.io/badge/LinkedIn-171017?style=for-the-badge&logo=linkedin&logoColor=FF69B4" alt="LinkedIn" />
-  </a>
-  <a href="./CV.md">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" />
-  </a>
+  <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-171017?style=for-the-badge&logo=linkedin&logoColor=FF69B4" alt="LinkedIn" /></a>
+  <a href="CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>
 </div>
 
 ## ♡ 01 / About me
@@ -22,26 +18,11 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 
 **Data Science & Analytics**
 
-![Python](https://img.shields.io/badge/Python-171017?style=flat-square&logo=python&logoColor=FF69B4)
-![SQL](https://img.shields.io/badge/SQL-171017?style=flat-square&logo=postgresql&logoColor=FF69B4)
-![Pandas](https://img.shields.io/badge/Pandas-171017?style=flat-square&logo=pandas&logoColor=FF69B4)
-![NumPy](https://img.shields.io/badge/NumPy-171017?style=flat-square&logo=numpy&logoColor=FF69B4)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-171017?style=flat-square&logo=scikitlearn&logoColor=FF69B4)
-![Jupyter](https://img.shields.io/badge/Jupyter-171017?style=flat-square&logo=jupyter&logoColor=FF69B4)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-171017?style=flat-square&logoColor=FF69B4)
-![Seaborn](https://img.shields.io/badge/Seaborn-171017?style=flat-square)
+![Python](https://img.shields.io/badge/Python-171017?style=flat-square&logo=python&logoColor=FF69B4) ![SQL](https://img.shields.io/badge/SQL-171017?style=flat-square&logo=postgresql&logoColor=FF69B4) ![Pandas](https://img.shields.io/badge/Pandas-171017?style=flat-square&logo=pandas&logoColor=FF69B4) ![NumPy](https://img.shields.io/badge/NumPy-171017?style=flat-square&logo=numpy&logoColor=FF69B4) ![scikit-learn](https://img.shields.io/badge/scikit--learn-171017?style=flat-square&logo=scikitlearn&logoColor=FF69B4) ![Jupyter](https://img.shields.io/badge/Jupyter-171017?style=flat-square&logo=jupyter&logoColor=FF69B4) ![Matplotlib](https://img.shields.io/badge/Matplotlib-171017?style=flat-square&logoColor=FF69B4) ![Seaborn](https://img.shields.io/badge/Seaborn-171017?style=flat-square)
 
 **Software Engineering & Tools**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-171017?style=flat-square&logo=javascript&logoColor=FF69B4)
-![Node.js](https://img.shields.io/badge/Node.js-171017?style=flat-square&logo=nodedotjs&logoColor=FF69B4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171017?style=flat-square&logo=postgresql&logoColor=FF69B4)
-![Supabase](https://img.shields.io/badge/Supabase-171017?style=flat-square&logo=supabase&logoColor=FF69B4)
-![Git](https://img.shields.io/badge/Git-171017?style=flat-square&logo=git&logoColor=FF69B4)
-![GitHub](https://img.shields.io/badge/GitHub-171017?style=flat-square&logo=github&logoColor=FF69B4)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-171017?style=flat-square)
-![Dynatrace](https://img.shields.io/badge/Dynatrace-171017?style=flat-square&logo=dynatrace&logoColor=FF69B4)
-![Power BI](https://img.shields.io/badge/Power_BI-171017?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-171017?style=flat-square&logo=javascript&logoColor=FF69B4) ![Node.js](https://img.shields.io/badge/Node.js-171017?style=flat-square&logo=nodedotjs&logoColor=FF69B4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171017?style=flat-square&logo=postgresql&logoColor=FF69B4) ![Supabase](https://img.shields.io/badge/Supabase-171017?style=flat-square&logo=supabase&logoColor=FF69B4) ![Git](https://img.shields.io/badge/Git-171017?style=flat-square&logo=git&logoColor=FF69B4) ![GitHub](https://img.shields.io/badge/GitHub-171017?style=flat-square&logo=github&logoColor=FF69B4) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-171017?style=flat-square) ![Dynatrace](https://img.shields.io/badge/Dynatrace-171017?style=flat-square&logo=dynatrace&logoColor=FF69B4) ![Power BI](https://img.shields.io/badge/Power_BI-171017?style=flat-square)
 
 ## ♡ 03 / Career journey
 
@@ -57,20 +38,11 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 | Sweet Liz · Gestão de estoque | Sistema web de controle de ingredientes e materiais | Node.js, PostgreSQL, Supabase |
 | Sweet Liz · Data Analytics | Análise exploratória de dados, indicadores e visualizações | Python, Pandas, Jupyter |
 
+Projetos acadêmicos de extensão universitária. Links e demonstrações públicas podem ser acrescentados quando autorizados pela parceira.
+
 ## ♡ 05 / Education
 
 **Tecnologia em Ciência de Dados** — Faculdade Anhanguera (2025–2028, em andamento).
 
 Estatística descritiva e inferencial · probabilidade · testes de hipóteses · regressão linear e logística · EDA · modelagem estatística.
 
-## ♡ Sonic & Amy
-
-<div align="center">
-  <img src="./assets/sonic-amy-game.gif" width="320" alt="Cena do jogo com Sonic e Amy" />
-</div>
-
----
-
-<div align="center">
-  <sub>♡ SYSTEM ONLINE · AMANDA BORGES ♡</sub>
-</div>

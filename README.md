@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
+  <img src="./banner.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
   <br/><br/>
   <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-171017?style=for-the-badge&logo=linkedin&logoColor=FF69B4" alt="LinkedIn" /></a>
   <a href="CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>

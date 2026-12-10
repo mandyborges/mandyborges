@@ -1,11 +1,11 @@
 <div align="center">
   <img src="./banner.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
   <br/><br/>
-  <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-171017?style=for-the-badge&logo=linkedin&logoColor=FF69B4" alt="LinkedIn" /></a>
-  <a href="CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>
+  <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-FF4695?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+  <a href="./CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>
 </div>
 
-## ♡ 01 / About me
+## ![♡ 01 / About me](./titulo-01.svg)
 
 Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP Investimentos, na área de Plataforma Core & Risco de Crédito. Tenho interesse em modelagem estatística, análise quantitativa, machine learning e automação aplicada ao mercado financeiro.
 
@@ -14,7 +14,7 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 - Interesses: risco de crédito, modelagem estatística e inteligência artificial.
 - Idiomas: inglês (C2) e espanhol (B1).
 
-## ♡ 02 / Tech stack
+## ![♡ 02 / Tech stack](./titulo-02.svg)
 
 **Data Science & Analytics**
 
@@ -24,14 +24,14 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-171017?style=flat-square&logo=javascript&logoColor=FF69B4) ![Node.js](https://img.shields.io/badge/Node.js-171017?style=flat-square&logo=nodedotjs&logoColor=FF69B4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171017?style=flat-square&logo=postgresql&logoColor=FF69B4) ![Supabase](https://img.shields.io/badge/Supabase-171017?style=flat-square&logo=supabase&logoColor=FF69B4) ![Git](https://img.shields.io/badge/Git-171017?style=flat-square&logo=git&logoColor=FF69B4) ![GitHub](https://img.shields.io/badge/GitHub-171017?style=flat-square&logo=github&logoColor=FF69B4) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-171017?style=flat-square) ![Dynatrace](https://img.shields.io/badge/Dynatrace-171017?style=flat-square&logo=dynatrace&logoColor=FF69B4) ![Power BI](https://img.shields.io/badge/Power_BI-171017?style=flat-square)
 
-## ♡ 03 / Career journey
+## ![♡ 03 / Career journey](./titulo-03.svg)
 
 | Período | Experiência |
 | :-- | :-- |
 | Ago. 2026 – atual | XP Investimentos — Software Engineer Intern · Plataforma Core & Risco de Crédito |
 | Set. 2025 – ago. 2026 | XP Investimentos — Jovem Aprendiz · Plataforma Core & Quant Dev |
 
-## ♡ 04 / Project files
+## ![♡ 04 / Project files](./titulo-04.svg)
 
 | Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
@@ -40,9 +40,17 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 
 Projetos acadêmicos de extensão universitária. Links e demonstrações públicas podem ser acrescentados quando autorizados pela parceira.
 
-## ♡ 05 / Education
+## ![♡ 05 / Education](./titulo-05.svg)
 
 **Tecnologia em Ciência de Dados** — Faculdade Anhanguera (2025–2028, em andamento).
 
 Estatística descritiva e inferencial · probabilidade · testes de hipóteses · regressão linear e logística · EDA · modelagem estatística.
 
+---
+
+<!-- Após enviar sonic-amy.gif para a raiz, retire os marcadores de comentário abaixo. -->
+<!--
+<div align="center">
+  <a href="https://www.deviantart.com/foxeygamer87sonic/art/Amy-chasing-Sonic-gif-988019105"><img src="./sonic-amy.gif" width="320" alt="Amy perseguindo Sonic — foxeygamer87sonic" /></a>
+</div>
+-->

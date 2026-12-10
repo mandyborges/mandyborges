@@ -1,5 +1,0 @@
-1. Acesse https://github.com/mandyborges/mandyborges (ou crie o repositório público mandyborges em https://github.com/new).
-2. Faça upload de README.md, CV.md e da pasta assets (mantendo banner.png dentro dela). Se já existir README.md, substitua seu conteúdo pelo novo.
-3. Confirme em Commit changes e volte para https://github.com/mandyborges.
-4. O GIF é externo, com crédito. Não foi possível confirmar seu carregamento no GitHub nem inspecionar todos os quadros. Se não aparecer, abra o link GIFDB, confira a cena e salve o GIF (observando seus termos), envie-o como assets/sonic-amy.gif e substitua o src externo por assets/sonic-amy.gif no README, mantendo o crédito.
-5. O CV.md é uma versão pública sem telefone e e-mail pessoais. Não publique dados internos de empresas ou dados da confeitaria sem autorização.

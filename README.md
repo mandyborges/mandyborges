@@ -63,7 +63,7 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 
 Estatística descritiva e inferencial · probabilidade · testes de hipóteses · regressão linear e logística · EDA · modelagem estatística.
 
-##
+## ♡ Sonic & Amy
 
 <div align="center">
   <img src="./assets/sonic-amy-game.gif" width="320" alt="Cena do jogo com Sonic e Amy" />

@@ -3,7 +3,7 @@
   <a href="./README.en.md"><img src="../assets/buttons/idioma-en-ativo.svg" width="130" alt="EN · English" /></a>
   <a href="./README.es.md"><img src="../assets/buttons/idioma-es.svg" width="130" alt="ES · Español" /></a>
   <br/><br/>
-  <img src="../assets/banners/banner-en.png" width="100%" alt="Hi, I’m Amanda! — Technology with purpose." />
+  <img src="../assets/banners/banner english.png" width="100%" alt="Hi, I’m Amanda! — Technology with purpose." />
   <br/><br/>
   <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-FF4695?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
   <a href="../docs/CV.md"><img src="https://img.shields.io/badge/Resume%20%28PT%29-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Resume in Portuguese" /></a>

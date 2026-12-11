@@ -50,6 +50,11 @@ Projetos acadêmicos de extensão universitária. Links e demonstrações públi
 
 Estatística descritiva e inferencial · probabilidade · testes de hipóteses · regressão linear e logística · EDA · modelagem estatística.
 
+<div align="center">
+
+![Pacman](https://raw.githubusercontent.com/Gabriel-Silva-Tech/Gabriel-Silva-Tech/output/pacman-contribution-graph.svg)
+
+</div>
 <!-- Quando assets/animations/sonic-amy.gif estiver no repositório, remova os marcadores de comentário que envolvem o bloco abaixo. -->
 <!--
 <div align="center">

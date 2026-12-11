@@ -1,4 +1,4 @@
-name: Draculaura contribution graph
+name: Pacman
 
 on:
   workflow_dispatch:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: draculaura-contribution-graph
+  group: pacman-contribution-graph-pink
   cancel-in-progress: false
 
 jobs:
@@ -43,7 +43,7 @@ jobs:
           svg = re.sub(r'#[0-9a-fA-F]{6}(?![0-9a-fA-F])', recolor, svg)
           for old, new in {'#0d1117':'#10070D','#161b22':'#241720','#21262d':'#291523'}.items():
               svg = re.sub(old, new, svg, flags=re.I)
-          Path('dist/draculaura-contribution-graph.svg').write_text(svg, encoding='utf-8')
+          Path('dist/pacman-contribution-graph-pink.svg').write_text(svg, encoding='utf-8')
           PY
 
       - name: Publish SVGs

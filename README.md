@@ -3,7 +3,7 @@
   <a href="./translations/README.en.md"><img src="./assets/buttons/idioma-en.svg" width="130" alt="EN · English" /></a>
   <a href="./translations/README.es.md"><img src="./assets/buttons/idioma-es.svg" width="130" alt="ES · Español" /></a>
   <br/><br/>
-  <img src="./assets/banners/banner-pt.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
+  <img src="./assets/banners/banner português.png" width="100%" alt="Oi, eu sou a Amanda! — Tecnologia com propósito." />
   <br/><br/>
   <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-FF4695?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
   <a href="./docs/CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>
@@ -50,6 +50,11 @@ Projetos acadêmicos de extensão universitária. Links e demonstrações públi
 
 Estatística descritiva e inferencial · probabilidade · testes de hipóteses · regressão linear e logística · EDA · modelagem estatística.
 
+<div align="center">
+
+![Pacman](https://raw.githubusercontent.com/Gabriel-Silva-Tech/Gabriel-Silva-Tech/output/pacman-contribution-graph.svg)
+
+</div>
 <!-- Quando assets/animations/sonic-amy.gif estiver no repositório, remova os marcadores de comentário que envolvem o bloco abaixo. -->
 <!--
 <div align="center">

@@ -1,0 +1,75 @@
+name: Pacman
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pacman-contribution-graph
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Generate Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          games: pacman
+          hide_month_labels: 'false'
+
+      - name: Apply pink palette
+        shell: bash
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import re, colorsys
+          import xml.etree.ElementTree as ET
+
+          source = Path('dist/pacman-contribution-graph-dark.svg')
+          svg = source.read_text(encoding='utf-8')
+          colors = {
+              '#0e4429': '#54213F', '#006d32': '#A82F6C',
+              '#26a641': '#FF4695', '#39d353': '#FF9ACB',
+              '#216e39': '#A82F6C', '#30a14e': '#FF4695',
+              '#40c463': '#F578B4', '#9be9a8': '#FF9ACB',
+              '#0d1117': '#10070D', '#161b22': '#241720',
+              '#21262d': '#291523', '#151b23': '#241720',
+              '#0d1116': '#10070D', '#010409': '#10070D',
+              '#2d333b': '#3D2334', '#30363d': '#583048',
+          }
+          palette = ['#54213F', '#A82F6C', '#FF4695', '#FF9ACB']
+          def recolor(match):
+              original = match.group(0)
+              color = original.lower()
+              if color in colors:
+                  return colors[color]
+              r, g, b = (int(color[i:i+2], 16)/255 for i in (1, 3, 5))
+              h, s, v = colorsys.rgb_to_hsv(r, g, b)
+              if 0.23 <= h <= 0.47 and s >= 0.24:
+                  return palette[min(3, int(v * 4))]
+              return original
+
+          svg = re.sub(r'#[0-9a-fA-F]{6}(?![0-9a-fA-F])', recolor, svg)
+          ET.fromstring(svg)
+          target = Path('dist/pacman-contribution-graph-pink.svg')
+          target.write_text(svg, encoding='utf-8')
+          print(f'Generated {target} ({target.stat().st_size} bytes)')
+          PYCODE
+
+      - name: Publish SVGs
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

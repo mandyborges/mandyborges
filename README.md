@@ -43,7 +43,7 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 | Sweet Liz · Data Analytics | Análise exploratória de dados, indicadores e visualizações | Python, Pandas, Jupyter |
 | [Credit Risk Analyzer](https://github.com/mandyborges/credit-risk-analyzer) | Simulador de risco de crédito com regressão logística e machine learning | Python, Scikit-learn, Streamlit |
 
-Projetos acadêmicos de extensão universitária. Links e demonstrações públicas podem ser acrescentados quando autorizados pela parceira.
+
 
 ## ![♡ 05 / Formação acadêmica](./assets/titles/titulo-pt-05.svg)
 

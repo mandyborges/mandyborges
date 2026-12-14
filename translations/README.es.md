@@ -41,8 +41,9 @@ Soy estudiante de Ciencia de Datos y pasante de Ingeniería de Software en XP In
 | :-- | :-- | :-- |
 | Sweet Liz · Gestión de inventario | Sistema web de control de ingredientes y materiales | Node.js, PostgreSQL, Supabase |
 | Sweet Liz · Data Analytics | Análisis exploratorio de datos, indicadores y visualizaciones | Python, Pandas, Jupyter |
+| [Credit Risk Analyzer](https://github.com/mandyborges/credit-risk-analyzer) | Simulador de riesgo de crédito mediante regresión logística y aprendizaje automático | Python, Scikit-learn, Streamlit |
 
-Proyectos académicos de extensión universitaria. Se podrán añadir enlaces y demostraciones públicas con autorización de la organización colaboradora.
+
 
 ## ![♡ 05 / Formación académica](../assets/titles/titulo-es-05.svg)
 

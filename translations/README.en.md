@@ -43,7 +43,7 @@ I am a Data Science student and Software Engineering Intern at XP Investimentos,
 | Sweet Liz · Data Analytics | Exploratory data analysis, indicators, and visualizations | Python, Pandas, Jupyter |
 | [Credit Risk Analyzer](https://github.com/mandyborges/credit-risk-analyzer) | Credit risk simulator using logistic regression and machine learning | Python, Scikit-learn, Streamlit |
 
-University community outreach projects. Public links and demos may be added with the partner’s authorization.
+
 
 ## ![♡ 05 / Education](../assets/titles/titulo-05.svg)
 

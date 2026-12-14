@@ -34,13 +34,14 @@ Sou estudante de Ciência de Dados e estagiária de Software Engineering na XP I
 | :-- | :-- |
 | Ago. 2026 – atual | XP Investimentos — Software Engineer Intern · Plataforma Core & Risco de Crédito |
 | Set. 2025 – ago. 2026 | XP Investimentos — Jovem Aprendiz · Plataforma Core & Quant Dev |
-| [Credit Risk Analyzer](https://github.com/mandyborges/credit-risk-analyzer) | Simulador de risco de crédito com regressão logística e machine learning | Python, Scikit-learn, Streamlit |
+
 ## ![♡ 04 / Projetos](./assets/titles/titulo-pt-04.svg)
 
 | Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
 | Sweet Liz · Gestão de estoque | Sistema web de controle de ingredientes e materiais | Node.js, PostgreSQL, Supabase |
 | Sweet Liz · Data Analytics | Análise exploratória de dados, indicadores e visualizações | Python, Pandas, Jupyter |
+| [Credit Risk Analyzer](https://github.com/mandyborges/credit-risk-analyzer) | Simulador de risco de crédito com regressão logística e machine learning | Python, Scikit-learn, Streamlit |
 
 Projetos acadêmicos de extensão universitária. Links e demonstrações públicas podem ser acrescentados quando autorizados pela parceira.
 
